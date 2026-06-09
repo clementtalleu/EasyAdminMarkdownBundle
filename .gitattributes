@@ -1,0 +1,13 @@
+# Keep these files in the Git repository but exclude them from the Composer
+# distribution archive (the package users actually download).
+/.github            export-ignore
+/demo               export-ignore
+/docs               export-ignore
+/recipe             export-ignore
+/tests              export-ignore
+/.gitattributes     export-ignore
+/.gitignore         export-ignore
+/.php-cs-fixer.dist.php export-ignore
+/phpstan.neon.dist  export-ignore
+/phpunit.dist.xml   export-ignore
+/CHANGELOG.md       export-ignore

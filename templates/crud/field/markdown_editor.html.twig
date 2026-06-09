@@ -1,0 +1,22 @@
+{# @var ea \EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext #}
+{# @var field \EasyCorp\Bundle\EasyAdminBundle\Dto\FieldDto #}
+{# @var entity \EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto #}
+{% set content = field.formattedValue %}
+
+{% if ea().crud.currentAction == 'detail' %}
+    {% if content is null or content is empty %}
+        {{ include('@EasyAdmin/label/null.html.twig') }}
+    {% elseif field.customOptions.get('renderAsHtml') is same as (false) %}
+        <pre class="ea-markdown-source">{{ content }}</pre>
+    {% else %}
+        <div class="ea-markdown-content">{{ content|ea_markdown_to_html }}</div>
+    {% endif %}
+{% else %}
+    {# index: render a short, plain-text excerpt (Markdown syntax stripped) #}
+    {% set excerpt = content|ea_markdown_to_text %}
+    {% if excerpt is empty %}
+        {{ include('@EasyAdmin/label/null.html.twig') }}
+    {% else %}
+        {{ excerpt|length > 128 ? excerpt|slice(0, 128) ~ '…' : excerpt }}
+    {% endif %}
+{% endif %}

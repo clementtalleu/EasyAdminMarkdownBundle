@@ -1,0 +1,26 @@
+{
+    "bundles": {
+        "ClementTalleu\\EasyAdminMarkdownBundle\\ClementTalleuEasyAdminMarkdownBundle": ["all"]
+    },
+    "aliases": ["easyadmin-markdown", "markdown-editor"],
+    "post-install-output": [
+        "<bg=blue;fg=white>      </> <fg=blue>EasyAdminMarkdownBundle</> is ready!",
+        "",
+        "  1. Install the EasyMDE assets in your importmap:",
+        "",
+        "     <comment>php bin/console importmap:require easymde/dist/easymde.min.js</comment>",
+        "     <comment>php bin/console importmap:require easymde/dist/easymde.min.css</comment>",
+        "",
+        "  2. (Optional) Render Markdown as HTML on the detail page:",
+        "",
+        "     <comment>composer require league/commonmark</comment>",
+        "",
+        "  3. Use the field in your CRUD controllers:",
+        "",
+        "     <comment>use ClementTalleu\\EasyAdminMarkdownBundle\\Field\\MarkdownEditorField;</comment>",
+        "     <comment>yield MarkdownEditorField::new('content');</comment>",
+        "",
+        "  Documentation: <comment>https://github.com/clementtalleu/easyadmin-markdown-bundle</comment>",
+        ""
+    ]
+}

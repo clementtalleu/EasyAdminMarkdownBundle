@@ -1,0 +1,12 @@
+{
+    "name": "@clementtalleu/easyadmin-markdown-bundle",
+    "description": "A Markdown editor field for EasyAdmin, powered by EasyMDE.",
+    "license": "MIT",
+    "private": true,
+    "symfony": {
+        "importmap": {
+            "easymde/dist/easymde.min.js": "^2.18.0",
+            "easymde/dist/easymde.min.css": "^2.18.0"
+        }
+    }
+}

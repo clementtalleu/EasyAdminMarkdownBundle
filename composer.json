@@ -1,0 +1,79 @@
+{
+    "name": "clementtalleu/easyadmin-markdown-bundle",
+    "description": "A Markdown editor field for EasyAdmin, powered by EasyMDE.",
+    "type": "symfony-bundle",
+    "keywords": [
+        "easyadmin",
+        "markdown",
+        "editor",
+        "easymde",
+        "symfony",
+        "field"
+    ],
+    "homepage": "https://github.com/clementtalleu/easyadmin-markdown-bundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Clément Talleu",
+            "homepage": "https://github.com/clementtalleu"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "easycorp/easyadmin-bundle": "^4.24 || ^5.0",
+        "symfony/asset-mapper": "^7.0 || ^8.0",
+        "symfony/form": "^7.0 || ^8.0",
+        "symfony/framework-bundle": "^7.0 || ^8.0",
+        "symfony/twig-bundle": "^7.0 || ^8.0"
+    },
+    "require-dev": {
+        "doctrine/doctrine-bundle": "^2.12",
+        "doctrine/orm": "^3.0",
+        "friendsofphp/php-cs-fixer": "^3.64",
+        "league/commonmark": "^2.4",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpstan/phpstan-symfony": "^2.0",
+        "phpunit/phpunit": "^11.3",
+        "symfony/browser-kit": "^7.0 || ^8.0",
+        "symfony/css-selector": "^7.0 || ^8.0",
+        "symfony/phpunit-bridge": "^7.0 || ^8.0",
+        "symfony/runtime": "^7.0",
+        "symfony/security-bundle": "^7.0"
+    },
+    "suggest": {
+        "league/commonmark": "To render the Markdown content as HTML on the 'detail' page (^2.4)."
+    },
+    "autoload": {
+        "psr-4": {
+            "ClementTalleu\\EasyAdminMarkdownBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ClementTalleu\\EasyAdminMarkdownBundle\\Tests\\": "tests/",
+            "ClementTalleu\\EasyAdminMarkdownBundle\\Demo\\": "demo/src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "phpstan/extension-installer": true,
+            "symfony/runtime": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0.x-dev"
+        }
+    },
+    "scripts": {
+        "cs": "php-cs-fixer fix --diff",
+        "cs:check": "php-cs-fixer fix --dry-run --diff",
+        "phpstan": "phpstan analyse",
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

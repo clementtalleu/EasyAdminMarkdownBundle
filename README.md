@@ -8,7 +8,7 @@ It provides a `MarkdownEditorField` that behaves like EasyAdmin's built-in
 a live preview, a toolbar and keyboard shortcuts. On the *detail* page the stored
 Markdown is rendered as sanitized HTML.
 
-![The MarkdownEditorField in an EasyAdmin form](https://raw.githubusercontent.com/clementtalleu/easyadmin-markdown-bundle/main/docs/images/editor.png)
+![The MarkdownEditorField in an EasyAdmin form](docs/images/editor.png)
 
 | | |
 |---|---|

@@ -35,12 +35,12 @@ final class Kernel extends BaseKernel
 
     public function getCacheDir(): string
     {
-        return sys_get_temp_dir().'/clementtalleu_easyadmin_markdown/cache/'.$this->environment;
+        return $this->getProjectDir().'/var/cache/'.$this->environment;
     }
 
     public function getLogDir(): string
     {
-        return sys_get_temp_dir().'/clementtalleu_easyadmin_markdown/log';
+        return $this->getProjectDir().'/var/log';
     }
 
     protected function configureContainer(ContainerConfigurator $container): void
